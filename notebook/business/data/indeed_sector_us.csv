@@ -1,0 +1,416 @@
+bulan,display_name,indeed_job_postings_index
+2020-02,Data & Analytics,99.826
+2020-02,"IT Infrastructure, Operations & Support",99.04
+2020-02,IT Systems & Solutions,98.727
+2020-02,Scientific Research & Development,100.213
+2020-02,Software Development,99.649
+2020-03,Data & Analytics,96.431
+2020-03,"IT Infrastructure, Operations & Support",94.973
+2020-03,IT Systems & Solutions,95.11
+2020-03,Scientific Research & Development,99.515
+2020-03,Software Development,98.213
+2020-04,Data & Analytics,69.619
+2020-04,"IT Infrastructure, Operations & Support",73.156
+2020-04,IT Systems & Solutions,70.17
+2020-04,Scientific Research & Development,75.938
+2020-04,Software Development,77.417
+2020-05,Data & Analytics,57.708
+2020-05,"IT Infrastructure, Operations & Support",66.31
+2020-05,IT Systems & Solutions,58.63
+2020-05,Scientific Research & Development,64.032
+2020-05,Software Development,66.554
+2020-06,Data & Analytics,56.848
+2020-06,"IT Infrastructure, Operations & Support",67.601
+2020-06,IT Systems & Solutions,59.027
+2020-06,Scientific Research & Development,67.636
+2020-06,Software Development,65.247
+2020-07,Data & Analytics,60.349
+2020-07,"IT Infrastructure, Operations & Support",70.972
+2020-07,IT Systems & Solutions,62.75
+2020-07,Scientific Research & Development,75.482
+2020-07,Software Development,67.34
+2020-08,Data & Analytics,61.643
+2020-08,"IT Infrastructure, Operations & Support",73.112
+2020-08,IT Systems & Solutions,65.037
+2020-08,Scientific Research & Development,80.562
+2020-08,Software Development,70.075
+2020-09,Data & Analytics,65.294
+2020-09,"IT Infrastructure, Operations & Support",75.392
+2020-09,IT Systems & Solutions,67.909
+2020-09,Scientific Research & Development,86.718
+2020-09,Software Development,72.944
+2020-10,Data & Analytics,69.974
+2020-10,"IT Infrastructure, Operations & Support",78.119
+2020-10,IT Systems & Solutions,70.847
+2020-10,Scientific Research & Development,91.156
+2020-10,Software Development,77.795
+2020-11,Data & Analytics,76.875
+2020-11,"IT Infrastructure, Operations & Support",80.872
+2020-11,IT Systems & Solutions,75.934
+2020-11,Scientific Research & Development,98.155
+2020-11,Software Development,83.617
+2020-12,Data & Analytics,82.839
+2020-12,"IT Infrastructure, Operations & Support",83.467
+2020-12,IT Systems & Solutions,79.935
+2020-12,Scientific Research & Development,102.629
+2020-12,Software Development,89.976
+2021-01,Data & Analytics,85.448
+2021-01,"IT Infrastructure, Operations & Support",85.208
+2021-01,IT Systems & Solutions,82.948
+2021-01,Scientific Research & Development,106.798
+2021-01,Software Development,93.427
+2021-02,Data & Analytics,93.202
+2021-02,"IT Infrastructure, Operations & Support",90.182
+2021-02,IT Systems & Solutions,92.085
+2021-02,Scientific Research & Development,114.184
+2021-02,Software Development,102.639
+2021-03,Data & Analytics,102.152
+2021-03,"IT Infrastructure, Operations & Support",96.678
+2021-03,IT Systems & Solutions,99.651
+2021-03,Scientific Research & Development,120.126
+2021-03,Software Development,112.249
+2021-04,Data & Analytics,110.07
+2021-04,"IT Infrastructure, Operations & Support",102.753
+2021-04,IT Systems & Solutions,105.752
+2021-04,Scientific Research & Development,127.563
+2021-04,Software Development,120.427
+2021-05,Data & Analytics,117.946
+2021-05,"IT Infrastructure, Operations & Support",109.915
+2021-05,IT Systems & Solutions,112.956
+2021-05,Scientific Research & Development,133.896
+2021-05,Software Development,131.336
+2021-06,Data & Analytics,124.037
+2021-06,"IT Infrastructure, Operations & Support",115.41
+2021-06,IT Systems & Solutions,119.48
+2021-06,Scientific Research & Development,137.966
+2021-06,Software Development,137.526
+2021-07,Data & Analytics,132.185
+2021-07,"IT Infrastructure, Operations & Support",121.69
+2021-07,IT Systems & Solutions,127.086
+2021-07,Scientific Research & Development,142.46
+2021-07,Software Development,145.724
+2021-08,Data & Analytics,140.625
+2021-08,"IT Infrastructure, Operations & Support",127.504
+2021-08,IT Systems & Solutions,137.295
+2021-08,Scientific Research & Development,149.077
+2021-08,Software Development,158.207
+2021-09,Data & Analytics,152.734
+2021-09,"IT Infrastructure, Operations & Support",134.583
+2021-09,IT Systems & Solutions,151.714
+2021-09,Scientific Research & Development,156.514
+2021-09,Software Development,173.611
+2021-10,Data & Analytics,160.62
+2021-10,"IT Infrastructure, Operations & Support",140.243
+2021-10,IT Systems & Solutions,158.21
+2021-10,Scientific Research & Development,161.624
+2021-10,Software Development,186.298
+2021-11,Data & Analytics,174.483
+2021-11,"IT Infrastructure, Operations & Support",146.088
+2021-11,IT Systems & Solutions,170.166
+2021-11,Scientific Research & Development,170.406
+2021-11,Software Development,202.468
+2021-12,Data & Analytics,188.315
+2021-12,"IT Infrastructure, Operations & Support",152.618
+2021-12,IT Systems & Solutions,182.997
+2021-12,Scientific Research & Development,176.821
+2021-12,Software Development,213.83
+2022-01,Data & Analytics,188.009
+2022-01,"IT Infrastructure, Operations & Support",150.976
+2022-01,IT Systems & Solutions,177.808
+2022-01,Scientific Research & Development,177.774
+2022-01,Software Development,216.092
+2022-02,Data & Analytics,195.818
+2022-02,"IT Infrastructure, Operations & Support",155.028
+2022-02,IT Systems & Solutions,187.299
+2022-02,Scientific Research & Development,184.13
+2022-02,Software Development,229.17
+2022-03,Data & Analytics,200.316
+2022-03,"IT Infrastructure, Operations & Support",156.569
+2022-03,IT Systems & Solutions,192.836
+2022-03,Scientific Research & Development,185.692
+2022-03,Software Development,228.738
+2022-04,Data & Analytics,199.124
+2022-04,"IT Infrastructure, Operations & Support",157.449
+2022-04,IT Systems & Solutions,195.664
+2022-04,Scientific Research & Development,182.159
+2022-04,Software Development,224.772
+2022-05,Data & Analytics,197.802
+2022-05,"IT Infrastructure, Operations & Support",158.061
+2022-05,IT Systems & Solutions,194.952
+2022-05,Scientific Research & Development,178.192
+2022-05,Software Development,226.658
+2022-06,Data & Analytics,189.914
+2022-06,"IT Infrastructure, Operations & Support",158.024
+2022-06,IT Systems & Solutions,186.808
+2022-06,Scientific Research & Development,172.864
+2022-06,Software Development,217.884
+2022-07,Data & Analytics,181.781
+2022-07,"IT Infrastructure, Operations & Support",153.721
+2022-07,IT Systems & Solutions,174.608
+2022-07,Scientific Research & Development,168.737
+2022-07,Software Development,202.034
+2022-08,Data & Analytics,170.034
+2022-08,"IT Infrastructure, Operations & Support",148.237
+2022-08,IT Systems & Solutions,162.538
+2022-08,Scientific Research & Development,163.458
+2022-08,Software Development,187.357
+2022-09,Data & Analytics,160.037
+2022-09,"IT Infrastructure, Operations & Support",143.117
+2022-09,IT Systems & Solutions,154.941
+2022-09,Scientific Research & Development,158.523
+2022-09,Software Development,173.932
+2022-10,Data & Analytics,150.589
+2022-10,"IT Infrastructure, Operations & Support",137.63
+2022-10,IT Systems & Solutions,145.871
+2022-10,Scientific Research & Development,154.102
+2022-10,Software Development,160.708
+2022-11,Data & Analytics,141.785
+2022-11,"IT Infrastructure, Operations & Support",133.041
+2022-11,IT Systems & Solutions,137.264
+2022-11,Scientific Research & Development,151.761
+2022-11,Software Development,147.075
+2022-12,Data & Analytics,132.46
+2022-12,"IT Infrastructure, Operations & Support",128.208
+2022-12,IT Systems & Solutions,127.73
+2022-12,Scientific Research & Development,146.741
+2022-12,Software Development,135.257
+2023-01,Data & Analytics,125.058
+2023-01,"IT Infrastructure, Operations & Support",122.199
+2023-01,IT Systems & Solutions,120.632
+2023-01,Scientific Research & Development,142.66
+2023-01,Software Development,126.308
+2023-02,Data & Analytics,117.24
+2023-02,"IT Infrastructure, Operations & Support",115.089
+2023-02,IT Systems & Solutions,114.264
+2023-02,Scientific Research & Development,138.311
+2023-02,Software Development,114.15
+2023-03,Data & Analytics,106.57
+2023-03,"IT Infrastructure, Operations & Support",111.732
+2023-03,IT Systems & Solutions,108.426
+2023-03,Scientific Research & Development,135.358
+2023-03,Software Development,102.535
+2023-04,Data & Analytics,99.987
+2023-04,"IT Infrastructure, Operations & Support",110.773
+2023-04,IT Systems & Solutions,104.863
+2023-04,Scientific Research & Development,132.128
+2023-04,Software Development,98.156
+2023-05,Data & Analytics,94.03
+2023-05,"IT Infrastructure, Operations & Support",106.736
+2023-05,IT Systems & Solutions,98.259
+2023-05,Scientific Research & Development,127.085
+2023-05,Software Development,97.336
+2023-06,Data & Analytics,87.234
+2023-06,"IT Infrastructure, Operations & Support",100.082
+2023-06,IT Systems & Solutions,90.926
+2023-06,Scientific Research & Development,122.12
+2023-06,Software Development,86.931
+2023-07,Data & Analytics,83.743
+2023-07,"IT Infrastructure, Operations & Support",96.294
+2023-07,IT Systems & Solutions,88.705
+2023-07,Scientific Research & Development,120.247
+2023-07,Software Development,83.512
+2023-08,Data & Analytics,80.628
+2023-08,"IT Infrastructure, Operations & Support",93.969
+2023-08,IT Systems & Solutions,86.37
+2023-08,Scientific Research & Development,118.419
+2023-08,Software Development,79.393
+2023-09,Data & Analytics,79.038
+2023-09,"IT Infrastructure, Operations & Support",91.308
+2023-09,IT Systems & Solutions,87.579
+2023-09,Scientific Research & Development,115.144
+2023-09,Software Development,77.274
+2023-10,Data & Analytics,76.291
+2023-10,"IT Infrastructure, Operations & Support",88.077
+2023-10,IT Systems & Solutions,86.091
+2023-10,Scientific Research & Development,111.36
+2023-10,Software Development,75.133
+2023-11,Data & Analytics,74.082
+2023-11,"IT Infrastructure, Operations & Support",86.691
+2023-11,IT Systems & Solutions,83.268
+2023-11,Scientific Research & Development,109.163
+2023-11,Software Development,72.978
+2023-12,Data & Analytics,73.95
+2023-12,"IT Infrastructure, Operations & Support",85.731
+2023-12,IT Systems & Solutions,81.999
+2023-12,Scientific Research & Development,107.819
+2023-12,Software Development,72.473
+2024-01,Data & Analytics,74.037
+2024-01,"IT Infrastructure, Operations & Support",85.058
+2024-01,IT Systems & Solutions,80.979
+2024-01,Scientific Research & Development,105.988
+2024-01,Software Development,71.806
+2024-02,Data & Analytics,71.917
+2024-02,"IT Infrastructure, Operations & Support",84.133
+2024-02,IT Systems & Solutions,79.329
+2024-02,Scientific Research & Development,104.053
+2024-02,Software Development,71.109
+2024-03,Data & Analytics,70.587
+2024-03,"IT Infrastructure, Operations & Support",84.035
+2024-03,IT Systems & Solutions,78.968
+2024-03,Scientific Research & Development,103.724
+2024-03,Software Development,70.764
+2024-04,Data & Analytics,70.191
+2024-04,"IT Infrastructure, Operations & Support",82.284
+2024-04,IT Systems & Solutions,79.768
+2024-04,Scientific Research & Development,101.86
+2024-04,Software Development,70.37
+2024-05,Data & Analytics,70.462
+2024-05,"IT Infrastructure, Operations & Support",80.105
+2024-05,IT Systems & Solutions,78.919
+2024-05,Scientific Research & Development,98.475
+2024-05,Software Development,69.127
+2024-06,Data & Analytics,70.494
+2024-06,"IT Infrastructure, Operations & Support",79.023
+2024-06,IT Systems & Solutions,79.906
+2024-06,Scientific Research & Development,95.896
+2024-06,Software Development,69.875
+2024-07,Data & Analytics,69.865
+2024-07,"IT Infrastructure, Operations & Support",78.403
+2024-07,IT Systems & Solutions,78.496
+2024-07,Scientific Research & Development,93.462
+2024-07,Software Development,70.111
+2024-08,Data & Analytics,68.325
+2024-08,"IT Infrastructure, Operations & Support",77.03
+2024-08,IT Systems & Solutions,78.422
+2024-08,Scientific Research & Development,91.874
+2024-08,Software Development,68.439
+2024-09,Data & Analytics,69.506
+2024-09,"IT Infrastructure, Operations & Support",75.958
+2024-09,IT Systems & Solutions,78.238
+2024-09,Scientific Research & Development,91.426
+2024-09,Software Development,69.377
+2024-10,Data & Analytics,69.404
+2024-10,"IT Infrastructure, Operations & Support",74.348
+2024-10,IT Systems & Solutions,76.813
+2024-10,Scientific Research & Development,90.455
+2024-10,Software Development,68.65
+2024-11,Data & Analytics,68.502
+2024-11,"IT Infrastructure, Operations & Support",73.977
+2024-11,IT Systems & Solutions,79.311
+2024-11,Scientific Research & Development,89.223
+2024-11,Software Development,67.313
+2024-12,Data & Analytics,67.922
+2024-12,"IT Infrastructure, Operations & Support",74.149
+2024-12,IT Systems & Solutions,81.554
+2024-12,Scientific Research & Development,87.889
+2024-12,Software Development,67.424
+2025-01,Data & Analytics,67.098
+2025-01,"IT Infrastructure, Operations & Support",74.89
+2025-01,IT Systems & Solutions,80.287
+2025-01,Scientific Research & Development,87.426
+2025-01,Software Development,67.46
+2025-02,Data & Analytics,65.732
+2025-02,"IT Infrastructure, Operations & Support",72.756
+2025-02,IT Systems & Solutions,74.749
+2025-02,Scientific Research & Development,82.855
+2025-02,Software Development,64.852
+2025-03,Data & Analytics,63.558
+2025-03,"IT Infrastructure, Operations & Support",71.085
+2025-03,IT Systems & Solutions,70.766
+2025-03,Scientific Research & Development,77.576
+2025-03,Software Development,62.307
+2025-04,Data & Analytics,63.529
+2025-04,"IT Infrastructure, Operations & Support",70.194
+2025-04,IT Systems & Solutions,70.94
+2025-04,Scientific Research & Development,74.418
+2025-04,Software Development,63.535
+2025-05,Data & Analytics,60.994
+2025-05,"IT Infrastructure, Operations & Support",68.701
+2025-05,IT Systems & Solutions,68.136
+2025-05,Scientific Research & Development,71.097
+2025-05,Software Development,62.676
+2025-06,Data & Analytics,62.53
+2025-06,"IT Infrastructure, Operations & Support",68.812
+2025-06,IT Systems & Solutions,68.787
+2025-06,Scientific Research & Development,70.752
+2025-06,Software Development,65.365
+2025-07,Data & Analytics,61.479
+2025-07,"IT Infrastructure, Operations & Support",66.889
+2025-07,IT Systems & Solutions,70.335
+2025-07,Scientific Research & Development,70.89
+2025-07,Software Development,65.446
+2025-08,Data & Analytics,61.263
+2025-08,"IT Infrastructure, Operations & Support",67.92
+2025-08,IT Systems & Solutions,70.145
+2025-08,Scientific Research & Development,70.485
+2025-08,Software Development,66.121
+2025-09,Data & Analytics,59.19
+2025-09,"IT Infrastructure, Operations & Support",65.597
+2025-09,IT Systems & Solutions,70.255
+2025-09,Scientific Research & Development,69.432
+2025-09,Software Development,64.746
+2025-10,Data & Analytics,59.06
+2025-10,"IT Infrastructure, Operations & Support",64.776
+2025-10,IT Systems & Solutions,69.443
+2025-10,Scientific Research & Development,69.819
+2025-10,Software Development,64.923
+2025-11,Data & Analytics,59.837
+2025-11,"IT Infrastructure, Operations & Support",64.171
+2025-11,IT Systems & Solutions,68.76
+2025-11,Scientific Research & Development,69.753
+2025-11,Software Development,66.227
+2025-12,Data & Analytics,59.069
+2025-12,"IT Infrastructure, Operations & Support",64.433
+2025-12,IT Systems & Solutions,69.727
+2025-12,Scientific Research & Development,71.165
+2025-12,Software Development,66.936
+2026-01,Data & Analytics,59.274
+2026-01,"IT Infrastructure, Operations & Support",64.989
+2026-01,IT Systems & Solutions,68.321
+2026-01,Scientific Research & Development,71.834
+2026-01,Software Development,68.163
+2026-02,Data & Analytics,61.451
+2026-02,"IT Infrastructure, Operations & Support",67.15
+2026-02,IT Systems & Solutions,71.26
+2026-02,Scientific Research & Development,73.94
+2026-02,Software Development,70.288
+2026-03,Data & Analytics,62.188
+2026-03,"IT Infrastructure, Operations & Support",70.494
+2026-03,IT Systems & Solutions,72.293
+2026-03,Scientific Research & Development,76.702
+2026-03,Software Development,71.706
+2026-04,Data & Analytics,62.874
+2026-04,"IT Infrastructure, Operations & Support",70.263
+2026-04,IT Systems & Solutions,72.695
+2026-04,Scientific Research & Development,78.346
+2026-04,Software Development,73.169
+2026-05,Data & Analytics,62.554
+2026-05,"IT Infrastructure, Operations & Support",70.785
+2026-05,IT Systems & Solutions,72.635
+2026-05,Scientific Research & Development,78.625
+2026-05,Software Development,74.465
+2026-06,Data & Analytics,61.565
+2026-06,"IT Infrastructure, Operations & Support",70.348
+2026-06,IT Systems & Solutions,69.871
+2026-06,Scientific Research & Development,77.657
+2026-06,Software Development,73.448
+2026-07,Data & Analytics,62.287
+2026-07,"IT Infrastructure, Operations & Support",71.509
+2026-07,IT Systems & Solutions,72.295
+2026-07,Scientific Research & Development,78.838
+2026-07,Software Development,75.343
+2026-08,Data & Analytics,60.572
+2026-08,"IT Infrastructure, Operations & Support",71.398
+2026-08,IT Systems & Solutions,72.97
+2026-08,Scientific Research & Development,79.516
+2026-08,Software Development,74.688
+2026-09,Data & Analytics,61.809
+2026-09,"IT Infrastructure, Operations & Support",70.452
+2026-09,IT Systems & Solutions,75.646
+2026-09,Scientific Research & Development,82.529
+2026-09,Software Development,77.458
+2026-10,Data & Analytics,63.366
+2026-10,"IT Infrastructure, Operations & Support",70.187
+2026-10,IT Systems & Solutions,77.57
+2026-10,Scientific Research & Development,84.396
+2026-10,Software Development,79.808
+2026-11,Data & Analytics,62.498
+2026-11,"IT Infrastructure, Operations & Support",71.421
+2026-11,IT Systems & Solutions,78.734
+2026-11,Scientific Research & Development,85.924
+2026-11,Software Development,81.971
+2026-12,Data & Analytics,62.7
+2026-12,"IT Infrastructure, Operations & Support",72.9
+2026-12,IT Systems & Solutions,79.3
+2026-12,Scientific Research & Development,86.785
+2026-12,Software Development,82.158
