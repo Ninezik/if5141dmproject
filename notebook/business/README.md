@@ -9,6 +9,7 @@ run in order, each one reads what the one before it saved in `data/`.
 02_evaluasi_model       data/dblp_194k_* (git lfs)            ->  data/evaluasi_model.csv, data/uplift_bootstrap.csv
 03_simulasi_revenue     bls wages (01) + hit rates (02)       ->  revenue model, markov chain, mcmc, business performance (saves nothing)
 model_bisnis.md         glossary, background, b2c/b2b scheme, bmc, value proposition canvas, design thinking
+project_notes.md        short summary for the slides: what the business does, goals, assumptions, main results
 ```
 
 before running:
