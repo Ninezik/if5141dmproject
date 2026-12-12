@@ -5,10 +5,10 @@ business case for the talent finder (`notebook/app.py`). all money is in usd, jo
 run in order, each one reads what the one before it saved in `data/`.
 
 ```
-01_pasar_dan_proyeksi   dblp raw parquet + external job data  ->  data/posterior_pertumbuhan.csv, data/proyeksi_topik.csv
-02_evaluasi_model       data/dblp_194k_* (git lfs)            ->  data/uplift_bootstrap.csv, data/evaluasi_model.csv
-03_simulasi_revenue     csv files from 01 and 02              ->  revenue, npv, cost-benefit (saves nothing)
-model_bisnis.md         background, b2c/b2b scheme, bmc, value proposition canvas, design thinking
+01_pasar_dan_proyeksi   dblp raw parquet + external job data  ->  data/proyeksi_topik.csv, data/posterior_pertumbuhan.csv
+02_evaluasi_model       data/dblp_194k_* (git lfs)            ->  data/evaluasi_model.csv, data/uplift_bootstrap.csv
+03_simulasi_revenue     bls wages (01) + hit rates (02)       ->  revenue model, markov chain, mcmc, business performance (saves nothing)
+model_bisnis.md         glossary, background, b2c/b2b scheme, bmc, value proposition canvas, design thinking
 ```
 
 before running:
@@ -30,5 +30,7 @@ small csv snapshots in `data/`, downloaded 13 december 2026. the notebooks only 
 ## notes
 
 - topics come from title keywords and only cover 34.6% of papers, so they show trends, not totals
-- the mcmc is a small metropolis-hastings written by hand, seed fixed, so results are the same on every run
-- every business assumption is in one dict in 03 (section 2). change it there and rerun
+- the mcmc is a small metropolis-hastings written by hand (growth rates in 01, search uplift in 03), seed fixed, so results are the same on every run
+- 03 models customers as a markov chain (calon -> aktif -> berhenti), first with fixed numbers, then simulated
+- every business assumption is in one table in 03 (section 1), 19 of 22 are our own guesses. change it there and rerun
+- each notebook starts with a short glossary

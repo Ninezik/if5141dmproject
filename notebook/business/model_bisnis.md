@@ -9,6 +9,39 @@ Angka di dokumen ini diambil dari tiga notebook di folder ini:
 
 Semua nilai uang dalam USD. Data pasar kerja yang dipakai hanya Amerika Serikat.
 
+## Glosarium
+
+Bisnis:
+- **B2B**: pelanggan berupa perusahaan. Di sini ada dua: perusahaan yang merekrut, dan vendor.
+- **B2C**: pelanggan perorangan, yaitu peneliti atau pencari kerja.
+- **Vendor**: agensi rekrutmen atau headhunter yang memakai platform kita sebagai alat kerja.
+- **Placement**: satu kandidat yang berhasil direkrut lewat kita.
+- **Fee placement**: bayaran untuk tiap placement, dihitung sebagai porsi gaji tahun pertama kandidat.
+- **Kursi**: satu akun pengguna di sisi B2B. Langganan dibayar per kursi.
+- **Freemium**: layanan dasar gratis, fitur tambahan berbayar (premium).
+- **Marketplace dua sisi**: platform yang mempertemukan dua kelompok, di sini talenta dan pemberi kerja.
+- **Shortlist**: daftar pendek kandidat yang paling cocok untuk satu kebutuhan.
+- **Outreach**: pesan pertama ke kandidat yang belum melamar.
+- **Fit Score**: skor kecocokan kandidat di `app.py`, dari kemiripan topik ditambah bonus jumlah paper dan rank venue.
+
+Kerangka:
+- **Business Model Canvas (BMC)**: satu halaman berisi 9 bagian yang menjelaskan cara bisnis membuat dan menjual nilai.
+- **Value Proposition Canvas (VPC)**: mencocokkan kebutuhan pelanggan dengan apa yang ditawarkan produk.
+- **Jobs, pains, gains**: di VPC, hal yang ingin diselesaikan pelanggan, hal yang menyulitkannya, dan hasil yang ia harapkan.
+- **Pain relievers, gain creators**: di VPC, cara produk mengurangi kesulitan dan menambah manfaat untuk pelanggan.
+- **Design thinking**: cara merancang solusi mulai dari memahami pengguna. Tahapnya empathize, define, ideate, prototype, test.
+- **Persona**: tokoh rekaan yang mewakili satu jenis pengguna.
+
+Angka:
+- **TAM / SAM**: ukuran seluruh pasar / bagian pasar yang relevan untuk layanan kita.
+- **Uplift**: berapa kali lebih baik model pencarian kita dibanding pencarian kata kunci.
+- **NPV**: jumlah semua arus kas 5 tahun dalam nilai sekarang. Kalau positif, bisnisnya menambah nilai.
+- **Balik modal**: saat kas kumulatif berubah dari negatif ke positif.
+- **LTV / CAC**: total revenue dari satu pelanggan selama berlangganan, dibagi biaya mendapatkannya.
+- **Konversi dan retensi**: porsi calon yang jadi pelanggan berbayar, dan porsi pelanggan yang lanjut di tahun berikutnya.
+
+Istilah metode (rantai Markov, MCMC, Monte Carlo, posterior) dijelaskan di awal notebook 01 dan 03.
+
 ## 1. Latar belakang: kenapa layanan ini menarik
 
 **Riset terus tumbuh, jadi stok talenta terus bertambah.**
@@ -121,7 +154,7 @@ Profil pelanggan:
 Value map:
 - Produk: kursi pencarian, ekspor shortlist CSV, draf pesan outreach, API.
 - Pain relievers: tidak perlu paham detail teknis untuk menemukan pakarnya. Pesan outreach menyebut karya spesifik kandidat.
-- Gain creators: peluang lowongan terisi naik (3,92% menjadi 5,44% di kasus dasar notebook 03).
+- Gain creators: peluang lowongan terisi naik (4,0% menjadi 5,6% di hitungan notebook 03).
 
 ### Peneliti / pencari kerja
 
@@ -157,10 +190,10 @@ Value map:
 - B2B: onboarding dan dukungan akun.
 
 **Revenue streams**
-- Fee placement (sekitar 50% revenue 5 tahun di simulasi).
-- Lisensi vendor (sekitar 32%).
-- Langganan perusahaan (sekitar 12%).
-- Premium B2C (sekitar 7%).
+- Lisensi vendor (41,9% revenue 5 tahun di hitungan notebook 03).
+- Fee placement (36,6%).
+- Langganan perusahaan (16,4%).
+- Premium B2C (5,1%).
 
 **Key resources**
 - Data DBLP dan ranking venue.
@@ -178,18 +211,24 @@ Value map:
 - Sumber data: DBLP, penyedia ranking venue.
 
 **Cost structure**
-- Tim (asumsi tengah 150.000 USD per tahun), ini yang terbesar.
-- Akuisisi pelanggan.
-- Infrastruktur dan perawatan model (asumsi tengah 6.000 dan 10.000 USD per tahun).
+- Tim (asumsi 150.000 USD per tahun), ini yang terbesar.
+- Pemasaran untuk mendapat calon pelanggan (asumsi 1.000 USD per calon B2B dan 3 USD per pengguna baru B2C).
+- Infrastruktur dan perawatan model (asumsi 6.000 dan 10.000 USD per tahun).
 
-## 6. Angka kunci dari simulasi
+## 6. Angka kunci dari notebook 03
 
-- Kasus dasar: revenue 123.321 USD di 2027 naik ke 477.082 USD di 2031. Balik modal di tahun ke-4. NPV 5 tahun 231.118 USD.
-- Simulasi 10.000 skenario: NPV pesimis 87.175 USD, dasar 959.652 USD, optimis 2.845.390 USD. Peluang NPV positif 92,9%, tapi 54,4% skenario rugi di tahun pertama.
-- Model pencarian: rasio manfaat/biaya median 3,34. Manfaat lebih besar dari biaya di 90,2% skenario.
-- Risiko terbesar: pertumbuhan klien B2B. Kalau klien tidak tumbuh, NPV negatif.
+Pelanggan dimodelkan sebagai rantai Markov dengan tiga status: Calon, Aktif, Berhenti.
 
-Angka-angka ini bergantung pada asumsi di notebook 03, bagian 2. Asumsi itu belum divalidasi ke calon pelanggan.
+- **Per pelanggan aktif per tahun:** perusahaan 6.580 USD, vendor 10.200 USD, B2C premium 120 USD. Satu placement bernilai 27.003 USD.
+- **Hitungan statis:** revenue 118.900 USD di 2027 naik ke 353.367 USD di 2031. Biaya 227.000 USD per tahun. Balik modal di tahun ke-5, NPV 5 tahun 37.340 USD.
+- **Simulasi acak (5.000 kali, uplift dari MCMC):** peluang NPV positif 60,3%. Di 28,3% simulasi, bisnis belum balik modal dalam 5 tahun.
+- **Nilai per pelanggan:** LTV / CAC perusahaan 5,5, vendor 15,3, B2C 3,0.
+- **Model pencarian:** uplift 1,40 (rentang 90%: 1,20 sampai 1,62). Rasio manfaat/biaya 1,66. Tanpa model NPV bisnisnya -1.071 USD.
+- **Tiga skenario:** NPV pesimis -453.934 USD, dasar 37.340 USD, optimis 798.859 USD.
+
+Penilaian kami: per pelanggan bisnis ini sehat, tapi secara keseluruhan masih tipis. Biaya tetapnya besar dibanding jumlah pelanggan di tahun-tahun awal. Hasilnya sangat bergantung pada konversi, retensi, dan peluang lowongan terisi.
+
+Dari 22 asumsi di notebook 03, 19 masih tebakan kami dan belum divalidasi ke calon pelanggan.
 
 ## 7. Risiko dan etika
 
