@@ -19,7 +19,7 @@ App ini adalah aplikasi Streamlit ("DBLP Talent & Headhunter Finder") untuk menc
 - setiap paper sudah digabung dengan ranking konferensi CORE. Kolom rank selalu terisi: A* 59.333, A 33.986, B 40.310, C 42.372, sisanya label seperti National, TBR, Multiconference, Unranked
 - sumber ranking: ICORE2026 untuk 169.617 paper (87,2%), sisanya dari daftar CORE lama (2008-2023) dan ERA2010
 - average_rating bernilai N/A untuk 108.257 paper dan tidak dipakai app
-- text_input berformat `Title: ... | Venue: ...`, kemungkinan ini teks yang di-embed
+- text_input berformat `Title: ... | Venue: ...`, dan ini teks yang di-embed (dicek di notebook/business/02: 175 dari 175 teks kembar punya embedding identik)
 - nama venue sudah dinormalisasi seperti di 01 (neurips, cvpr), tapi nama author masih huruf asli (`Tim Oates 0001`), tidak di-lowercase seperti di 01
 - venue terbanyak: neurips 10.317, aaai 6.352, icassp 5.986, iclr 5.978, icml 5.867, cvpr 5.586
 - ada 292 judul duplikat
