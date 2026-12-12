@@ -1,0 +1,10 @@
+topik,acceptance,regresi biasa (%),tumbuh/tahun median (%),batas 5% (%),batas 95% (%),paper 2024,2030 median,2030 batas 5%,2030 batas 95%
+ai & machine learning,0.33,18.6,18.6,16.4,20.7,52772,148644,115487,191038
+keamanan & privasi,0.33,8.2,8.2,6.7,9.7,11568,18880,15581,22836
+jaringan & komunikasi,0.33,-0.5,-0.4,-2.4,1.4,9456,9114,6927,11805
+rekayasa perangkat lunak,0.33,-1.4,-1.4,-2.9,0.1,3449,2914,2351,3597
+data & basis data,0.33,2.8,2.8,2.0,3.6,5775,6707,6010,7464
+hci & desain,0.33,3.8,3.8,1.7,5.9,3242,4222,3176,5533
+robotika & kontrol,0.33,6.7,6.8,5.1,8.3,9292,12830,10407,15717
+hardware & arsitektur,0.33,0.4,0.5,-1.4,2.2,3654,3380,2624,4315
+semua paper,0.33,2.6,2.7,1.6,3.7,214131,236401,205065,272293
