@@ -115,7 +115,7 @@ flowchart LR
     V -- kandidat --> H
 ```
 
-Garis putus-putus adalah aliran uang.
+Garis putus-putus adalah aliran uang. Versi gambar dari skema ini, ditambah alur langkah demi langkah untuk tiap pelanggan, ada di notebook 03 bagian 2.
 
 **B2C (peneliti dan pencari kerja)**
 - Gratis: profil otomatis dari publikasi, klaim profil, tanda "terbuka untuk tawaran".

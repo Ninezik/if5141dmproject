@@ -132,7 +132,7 @@ Biaya:
 - `model_bisnis.md`: latar belakang, design thinking, skema layanan (diagram), value proposition canvas, BMC, risiko, sumber.
 - `01_pasar_dan_proyeksi.ipynb`: grafik paper per topik, indeks lowongan dan porsi lowongan AI, porsi AI di paper vs lowongan, proyeksi 2030 dengan rentang.
 - `02_evaluasi_model.ipynb`: tabel hit@10 empat cara pencarian.
-- `03_simulasi_revenue.ipynb`: tabel asumsi, graf rantai Markov pelanggan, grafik revenue vs biaya, sebaran uplift dari MCMC, sebaran NPV, tabel LTV/CAC, tabel tiga skenario.
+- `03_simulasi_revenue.ipynb`: tabel asumsi, graf gambaran besar platform dan aliran uang, diagram alur langkah demi langkah untuk perusahaan, vendor, dan B2C (bagian 2), graf rantai Markov pelanggan, grafik revenue vs biaya, sebaran uplift dari MCMC, sebaran NPV, tabel LTV/CAC, tabel tiga skenario.
 - `../app.py`: prototipe aplikasinya.
 - `../../docs/notes-talent-finder-app.md`: catatan teknis tentang app dan datanya.
 

@@ -32,6 +32,7 @@ small csv snapshots in `data/`, downloaded 13 december 2026. the notebooks only 
 
 - topics come from title keywords and only cover 34.6% of papers, so they show trends, not totals
 - the mcmc is a small metropolis-hastings written by hand (growth rates in 01, search uplift in 03), seed fixed, so results are the same on every run
+- 03 section 2 draws the business flow: one overview graph, then step by step flows for companies, vendors and b2c
 - 03 models customers as a markov chain (calon -> aktif -> berhenti), first with fixed numbers, then simulated
 - every business assumption is in one table in 03 (section 1), 19 of 22 are our own guesses. change it there and rerun
 - each notebook starts with a short glossary
