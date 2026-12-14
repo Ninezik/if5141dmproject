@@ -31,6 +31,7 @@ then open the notebooks in VS Code and pick the `.venv` kernel (or just run `uv 
 
 ## PPT
 - https://docs.google.com/presentation/d/1nreiP2tZ0kMkn3dBQu0zIoZEGhNYgGtd3vo2jb9bs8o/edit?slide=id.p#slide=id.p
+- https://docs.google.com/presentation/d/1uGzI3pADJvf8LInlYDLMTwFrX1MJLtuQOl2o0pudx-0/edit
 
 ## Ketentuan
 - https://drive.google.com/file/d/1z2dm1tqINnAu5SSPrnxj3ZPkvT6IfoWV/view?usp=sharing
